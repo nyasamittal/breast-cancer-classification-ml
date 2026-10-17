@@ -1,4 +1,4 @@
-# Breast Cancer Classification — ML Pipeline
+# Breast Cancer Classification - ML Pipeline
 
 ## Overview
 End-to-end supervised learning pipeline to classify breast cancer tumors
